@@ -1,0 +1,10 @@
+{
+  "expected": {"desktop_id":"toy-notes-desktop","file_id":"trip-notes","unsaved_text":"Pack the blue map."},
+  "sessions": [
+    {"id":"exact","booted":true,"observed":{"desktop_id":"toy-notes-desktop","file_id":"trip-notes","unsaved_text":"Pack the blue map."}},
+    {"id":"wrong-note","booted":true,"observed":{"desktop_id":"toy-notes-desktop","file_id":"packing-list","unsaved_text":"Pack the blue map."}},
+    {"id":"draft-lost","booted":true,"observed":{"desktop_id":"toy-notes-desktop","file_id":"trip-notes","unsaved_text":""}},
+    {"id":"boot-only","booted":true,"observed":{"desktop_id":"toy-notes-desktop"}},
+    {"id":"no-boot","booted":false,"observed":{}}
+  ]
+}
